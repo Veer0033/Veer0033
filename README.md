@@ -24,13 +24,25 @@ I'm a technical architect and engineering lead with **14 years** of taking produ
 
 ## Featured work
 
-- **[JetpackComposeNewsApp](https://github.com/Veer0033/JetpackComposeNewsApp)** — a Compose news app built with MVVM, Hilt, Room, Retrofit and Paging, with unit and UI tests. *(Being modernized, see below.)*
+**[Fleet Pulse](https://github.com/Veer0033/fleet-pulse)** is one small product (simulated cold-chain sensors with an AI-written insight per device) built across several stacks against one API contract, with the cost and the friction measured rather than argued.
 
-## Currently building
+| Area | Repository | What it shows |
+|---|---|---|
+| Native iOS | [fleet-pulse-ios](https://github.com/Veer0033/fleet-pulse-ios) | SwiftUI, Swift 6 strict concurrency, Swift Charts, no third-party dependencies |
+| Cross-platform | [fleet-pulse-react-native](https://github.com/Veer0033/fleet-pulse-react-native) · [fleet-pulse-flutter](https://github.com/Veer0033/fleet-pulse-flutter) · [fleet-pulse-kmp](https://github.com/Veer0033/fleet-pulse-kmp) | Expo, Flutter, and Kotlin/Compose Multiplatform running on Android, iOS and desktop from one codebase |
+| Native Android | [JetpackComposeNewsApp](https://github.com/Veer0033/JetpackComposeNewsApp) | Compose app taken to a current toolchain with a measured before/after, including a launch crash that a green build hid |
+| Backend and AI | [fleet-pulse-api](https://github.com/Veer0033/fleet-pulse-api) | Kotlin, Spring Boot; a model behind a port with structured output and a deterministic fallback; contract-tested; Docker |
+| AWS | [fleet-pulse-aws](https://github.com/Veer0033/fleet-pulse-aws) | CDK: Fargate behind a load balancer, secrets, alarms, a GitHub OIDC deploy role; tested and synthesized, not deployed |
+| Claude, MCP, evals | [android-build-doctor](https://github.com/Veer0033/android-build-doctor) | An MCP server and bounded agent that diagnose failing Android builds, with an evaluation suite whose first untuned run is committed as it came out |
+| Team practice | [ai-engineering-playbook](https://github.com/Veer0033/ai-engineering-playbook) | How a team adopts AI coding tools safely: templates, a review checklist, a failure catalog, a rollout plan |
 
-- Modernizing the News app to a current Android stack, with the upgrade documented step by step.
-- A reference project that connects **BLE → Kotlin Multiplatform → Spring Boot → LLM** end to end.
-- An engineering-team playbook for working with AI coding tools: what works, what breaks, and how to review AI-written code.
+Each repository says what was verified by running and what was not. Simulated data only; no live-model or AWS-deployment results yet.
+
+## Currently working on
+
+- Measured results for the model-backed parts (the insight endpoint and the build doctor) once a live key is available.
+- Deploying the AWS stack to an account and writing up what the documentation got wrong.
+- Real Bluetooth adapters behind the Kotlin Multiplatform sensor interface, which is simulated today.
 
 ## Let's connect
 
